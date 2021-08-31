@@ -1,4 +1,3 @@
-Welcome to the tuzmo wiki!
 <a href="https://maps.google.com/url?sa=t&url=http%3A%2F%2Ftuzmo.com">https://maps.google.com/url?sa=t&url=http%3A%2F%2Ftuzmo.com</a>
 <a href="https://images.google.de/url?sa=t&url=http%3A%2F%2Ftuzmo.com">https://images.google.de/url?sa=t&url=http%3A%2F%2Ftuzmo.com</a>
 <a href="https://images.google.co.uk/url?sa=t&url=https%3A%2F%2Ftuzmo.com">https://images.google.co.uk/url?sa=t&url=https%3A%2F%2Ftuzmo.com</a>
